@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🤝 Are you a nonprofit with a problem to solve?
+    url: https://ohack.dev/nonprofits
+    about: Submit your problem statement on ohack.dev — that's our front door for nonprofits, not GitHub.
+  - name: 🧭 Want to mentor at a hackathon?
+    url: https://ohack.dev/mentors
+    about: Mentor signup lives on ohack.dev.
+  - name: 👨‍⚖️ Want to judge at a hackathon?
+    url: https://ohack.dev/judges
+    about: Judge signup lives on ohack.dev.
+  - name: 💬 Question or open-ended discussion
+    url: https://github.com/opportunity-hack/ops/discussions
+    about: For "should we do X" conversations and ideas.
+  - name: 🌐 Opportunity Hack Slack
+    url: https://slack.ohack.dev
+    about: Join 2,500+ technologists building for nonprofits.

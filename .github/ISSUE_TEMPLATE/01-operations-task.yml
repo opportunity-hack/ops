@@ -1,0 +1,54 @@
+name: 🛠️ Operations task
+description: A concrete task that needs to get done.
+title: "[Task] "
+labels: ["type:task"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What is this and why does it matter? 1–3 sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Done looks like
+      description: What's the deliverable? How do we know it's done?
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / context dump
+      description: Links, prior art, things to be careful of.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - hackathon-fall-2026
+        - hackathon-spring-2027
+        - mentors
+        - judges
+        - nonprofits
+        - sponsors
+        - community
+        - infra
+        - marketing
+        - governance
+        - product-planning-tool
+        - product-app-flow
+        - analytics
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Open to outside contributors?
+      options:
+        - "Yes — good first task"
+        - "Yes — bigger lift, help wanted"
+        - "No — internal only"
+    validations:
+      required: true

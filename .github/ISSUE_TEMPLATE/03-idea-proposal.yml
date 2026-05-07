@@ -1,0 +1,40 @@
+name: 💡 Idea or Proposal
+description: A "what if we…" suggestion. Lower commitment than a task.
+title: "[Idea] "
+labels: ["type:experiment"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for ideas, suggestions, and "what if we tried…" thinking.
+        
+        If your idea is more of a question or "should we even do this?", consider opening a [Discussion](../../discussions) instead.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What are you proposing? 1–3 sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this would be valuable
+      description: Who benefits? What problem does it address?
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: Rough shape of how it could work
+      description: Optional. Even a napkin sketch in words is helpful.
+  - type: dropdown
+    id: willing
+    attributes:
+      label: Would you be willing to help build it?
+      options:
+        - "Yes, I'd lead it"
+        - "Yes, I'd contribute"
+        - "I'm just suggesting — happy to advise"
+    validations:
+      required: true

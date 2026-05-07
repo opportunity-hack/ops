@@ -1,0 +1,59 @@
+name: 🙋 Volunteer Opportunity
+description: I want to contribute to OHack. Tell me what's on offer.
+title: "[Volunteer] "
+labels: ["area:community", "help-wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome! Use this if you want to volunteer but don't see an issue that fits, or if you want to introduce yourself.
+        
+        If you've already found an issue you like, just comment on it directly — that's faster.
+  - type: input
+    id: name
+    attributes:
+      label: Your name (or how you want to be known)
+    validations:
+      required: true
+  - type: input
+    id: links
+    attributes:
+      label: LinkedIn, GitHub, or portfolio link
+  - type: dropdown
+    id: skills
+    attributes:
+      label: What do you do?
+      multiple: true
+      options:
+        - Software engineering (frontend)
+        - Software engineering (backend)
+        - Software engineering (full-stack)
+        - Mobile development
+        - Data / ML / AI
+        - Product management
+        - Technical program management
+        - Design (UX / UI)
+        - Design (brand / visual)
+        - Writing / content
+        - Sponsor / partnership outreach
+        - Operations / community
+        - Other (describe below)
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Realistic hours per week you can commit
+      placeholder: e.g., 2–4 hours
+    validations:
+      required: true
+  - type: textarea
+    id: interest
+    attributes:
+      label: What pulled you in?
+      description: What kind of problem or area interests you most? Is there an issue you're already eyeing?
+  - type: textarea
+    id: experience
+    attributes:
+      label: Anything you've shipped you're proud of?
+      description: Optional. A link or a sentence is plenty.

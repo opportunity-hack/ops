@@ -1,0 +1,36 @@
+name: 🔁 Retro Action Item
+description: An action item from a hackathon retrospective.
+title: "[Retro] "
+labels: ["type:retro-action"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Which retro / event?
+      placeholder: e.g., Spring 2026 Hackathon retrospective
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did we observe?
+      description: The thing that happened (or didn't happen) that triggered this.
+    validations:
+      required: true
+  - type: textarea
+    id: action
+    attributes:
+      label: What's the action?
+      description: Concrete change for the next event.
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target event
+      options:
+        - "Fall 2026 Hackathon"
+        - "Spring 2027 Hackathon"
+        - "All future hackathons (process change)"
+    validations:
+      required: true
