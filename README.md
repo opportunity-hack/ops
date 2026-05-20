@@ -26,6 +26,10 @@ See the [project board](../../projects) for everything.
 
 Comment on an issue to claim it. We'll respond within a few days.
 
+New contributors can follow the one-page
+[contributor onboarding guide](./CONTRIBUTOR_ONBOARDING.md) for how to claim work,
+set up for different task areas, and ask for help.
+
 ## Roadmap
 
 The short version of where we're headed:

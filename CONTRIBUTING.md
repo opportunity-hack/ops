@@ -2,6 +2,11 @@
 
 We work in public. If you can read this, you can help.
 
+New here? Start with the
+[contributor onboarding guide](CONTRIBUTOR_ONBOARDING.md) for how to claim work,
+which setup to use for each work area, communication norms, ownership, and Slack
+welcome templates.
+
 ## How we work
 
 **Issues** = "this needs to happen." If you can scope it, you can claim it.
